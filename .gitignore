@@ -1,0 +1,44 @@
+# 运行时与缓存产物
+.env
+venv/
+.venv/
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+data/
+logs/
+tmp/
+temp/
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# round 元数据，不进项目仓库
+score.json
+
+# 取证产物（每次重跑都会重新生成）
+out/
+
+# 压力集生成物（脚本可重跑生成，不入库）
+tests/stress/generated/
+
+# T56 数据获取产物：脚本可重跑生成，大文件不入库；保留生成脚本、清单 JSON 与 README
+tests/datasets/public/*
+tests/datasets/cache/*
+tests/datasets/synthea/*
+!tests/datasets/public/manifest.json
+!tests/datasets/synthea/manifest.json
+!tests/datasets/cache/README.md
+
+# T23 四路一致性夹具派生产物（make_conformance_fixture.py 可重跑生成，不入库）
+tests/conformance/source_case/derived/

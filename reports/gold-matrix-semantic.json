@@ -1,0 +1,456 @@
+{
+  "generated_at": "2026-12-22 02:28:32",
+  "layer": "语义层",
+  "metrics": {
+    "scorable_total": 19,
+    "high_risk_total": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "refusal_rate": 0.3158,
+    "refusal_composition": {
+      "依据冲突": 4,
+      "缺出院记录（原文缺依据）": 2
+    },
+    "refusal": {
+      "expected_refusal_total": 6,
+      "actual_refusal_total": 6,
+      "correct_refusal": 6
+    },
+    "miss_attribution": {},
+    "naive_baseline_v1": {
+      "precision": 0.3125,
+      "recall": 1.0,
+      "refusal_rate": 0.0,
+      "note": "朴素两表字符串比对基线（无拒判逻辑），仅用于证明子内核迭代价值"
+    },
+    "by_rule": {
+      "R13": {
+        "total": 13,
+        "hit": 13,
+        "error": 0
+      },
+      "R14": {
+        "total": 6,
+        "hit": 6,
+        "error": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "gold-sem-hw-001",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:同族合法口径差",
+      "principle_ids": [
+        "字段规范§4"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-002",
+      "rule_id": "R14",
+      "expected": "差异",
+      "actual": "差异",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:清单侧抄错",
+      "principle_ids": [
+        "字段规范§4"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-003",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "依据互相冲突：入院诊断「急性ST段抬高型心肌梗死」、收治「急性前壁心肌梗死」 指向不同主诊断，说明一无法裁定从谁，不得强行二选一",
+      "decided_by": "subkernel:依据冲突拒判",
+      "principle_ids": [
+        "说明一·依据冲突"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-004",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "原文缺依据：住院诊疗过程无出院记录段落，取不到主诊断选择的依据原文",
+      "decided_by": "subkernel:缺出院记录拒判",
+      "principle_ids": [],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "一致",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-005",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:恶性肿瘤原则A",
+      "principle_ids": [
+        "原则A"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 3,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-006",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:恶性肿瘤原则C",
+      "principle_ids": [
+        "原则C"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-007",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "依据互相冲突：入院诊断「急性肠梗阻」、出院主要诊断「直肠恶性肿瘤」 指向不同主诊断，说明一无法裁定从谁，不得强行二选一",
+      "decided_by": "subkernel:依据冲突拒判",
+      "principle_ids": [
+        "说明一·依据冲突"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "一致",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-008",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:原则1-2随出院主要诊断",
+      "principle_ids": [
+        "原则1-2"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-009",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:多部位损伤选最重",
+      "principle_ids": [
+        "多部位损伤"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 3,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-010",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:原则1-2随出院主要诊断",
+      "principle_ids": [
+        "原则1-2"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-011",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "原文缺依据：住院诊疗过程无出院记录段落，取不到主诊断选择的依据原文",
+      "decided_by": "subkernel:缺出院记录拒判",
+      "principle_ids": [],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "一致",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-012",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:急诊留观随留观诊断",
+      "principle_ids": [
+        "急诊留观"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-013",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:症状不作主诊断",
+      "principle_ids": [
+        "原则1-2"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-014",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:门诊手术室随手术诊断",
+      "principle_ids": [
+        "门诊手术室入院"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-015",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "依据互相冲突：门诊诊断「右侧腹股沟疝」、出院主要诊断「精索鞘膜积液」 指向不同主诊断，说明一无法裁定从谁，不得强行二选一",
+      "decided_by": "subkernel:依据冲突拒判",
+      "principle_ids": [
+        "说明一·依据冲突"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-016",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:双侧受支持合法口径差",
+      "principle_ids": [
+        "字段规范§4"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-017",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:双侧受支持合法口径差",
+      "principle_ids": [
+        "字段规范§4"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-018",
+      "rule_id": "R14",
+      "expected": "差异",
+      "actual": "差异",
+      "high_risk": false,
+      "scorable": true,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:清单侧抄错",
+      "principle_ids": [
+        "字段规范§4"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 0,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-019",
+      "rule_id": "R14",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": false,
+      "scorable": true,
+      "refused": true,
+      "refuse_reason": "依据互相冲突：入院诊断「急性脑梗死」、主要诊断按「上消化道出血」 指向不同主诊断，说明一无法裁定从谁，不得强行二选一",
+      "decided_by": "subkernel:依据冲突拒判",
+      "principle_ids": [
+        "说明一·依据冲突"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "差异",
+      "hit": true,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-020",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "一致",
+      "high_risk": true,
+      "scorable": false,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:原则1-2随出院主要诊断",
+      "principle_ids": [
+        "原则1-2"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "差异",
+      "hit": null,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-021",
+      "rule_id": "R14",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "high_risk": true,
+      "scorable": false,
+      "refused": true,
+      "refuse_reason": "依据互相冲突：入院诊断「急性化脓性阑尾炎」、出院主要诊断「急性阑尾炎」 指向不同主诊断，说明一无法裁定从谁，不得强行二选一",
+      "decided_by": "subkernel:依据冲突拒判",
+      "principle_ids": [
+        "说明一·依据冲突"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 2,
+      "naive_baseline": "差异",
+      "hit": null,
+      "miss_attribution": ""
+    },
+    {
+      "case_id": "gold-sem-hw-022",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "一致",
+      "high_risk": true,
+      "scorable": false,
+      "refused": false,
+      "refuse_reason": "",
+      "decided_by": "subkernel:原则1-2随出院主要诊断",
+      "principle_ids": [
+        "原则1-2"
+      ],
+      "needs_human_confirmation": true,
+      "basis_ref_count": 1,
+      "naive_baseline": "一致",
+      "hit": null,
+      "miss_attribution": ""
+    }
+  ],
+  "high_risk_note": "最高危组（high_risk_fabricated_basis）属出处强校验域：机械出处校验查不了语义支撑，由 basis_guard + 人工确认门拦截，不计入语义层 precision/recall，单独报告条数。"
+}

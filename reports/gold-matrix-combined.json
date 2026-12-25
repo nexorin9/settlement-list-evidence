@@ -1,0 +1,582 @@
+{
+  "generated_at": "2026-12-22 02:28:32",
+  "metrics": {
+    "scorable_total": 69,
+    "precision": 1.0,
+    "recall": 1.0,
+    "refusal_rate": 0.2174,
+    "accuracy": 1.0,
+    "by_layer": {
+      "确定性层": {
+        "total": 50,
+        "metrics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "refusal_rate": 0.18
+        }
+      },
+      "语义层": {
+        "total": 19,
+        "metrics": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "refusal_rate": 0.3158
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-001",
+      "rule_id": "R4",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-002",
+      "rule_id": "R2",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-003",
+      "rule_id": "R5",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-004",
+      "rule_id": "R11",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-005",
+      "rule_id": "R9",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-006",
+      "rule_id": "R1",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-007",
+      "rule_id": "R12",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-imp-008",
+      "rule_id": "R3",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-001",
+      "rule_id": "R4",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-002",
+      "rule_id": "R4",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-003",
+      "rule_id": "R1",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-004",
+      "rule_id": "R1",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-005",
+      "rule_id": "R5",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-006",
+      "rule_id": "R11",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-007",
+      "rule_id": "R12",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-008",
+      "rule_id": "R9",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-009",
+      "rule_id": "R1",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-010",
+      "rule_id": "R1",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-011",
+      "rule_id": "R2",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-012",
+      "rule_id": "R2",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-013",
+      "rule_id": "R2",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-014",
+      "rule_id": "R2",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-015",
+      "rule_id": "R2",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-016",
+      "rule_id": "R3",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-017",
+      "rule_id": "R3",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-018",
+      "rule_id": "R3",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-019",
+      "rule_id": "R4",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-020",
+      "rule_id": "R5",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-021",
+      "rule_id": "R5",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-022",
+      "rule_id": "R6",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-023",
+      "rule_id": "R6",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-024",
+      "rule_id": "R6",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-025",
+      "rule_id": "R6",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-026",
+      "rule_id": "R7",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-027",
+      "rule_id": "R7",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-028",
+      "rule_id": "R7",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-029",
+      "rule_id": "R8",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-030",
+      "rule_id": "R8",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-031",
+      "rule_id": "R8",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-032",
+      "rule_id": "R9",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-033",
+      "rule_id": "R9",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-034",
+      "rule_id": "R9",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-035",
+      "rule_id": "R10",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-036",
+      "rule_id": "R10",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-037",
+      "rule_id": "R10",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-038",
+      "rule_id": "R11",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-039",
+      "rule_id": "R11",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-040",
+      "rule_id": "R11",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-041",
+      "rule_id": "R12",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "确定性层",
+      "case_id": "gold-det-hw-042",
+      "rule_id": "R12",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-001",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-002",
+      "rule_id": "R14",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-003",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-004",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-005",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-006",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-007",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-008",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-009",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-010",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-011",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-012",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-013",
+      "rule_id": "R13",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-014",
+      "rule_id": "R13",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-015",
+      "rule_id": "R13",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-016",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-017",
+      "rule_id": "R14",
+      "expected": "一致",
+      "actual": "一致",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-018",
+      "rule_id": "R14",
+      "expected": "差异",
+      "actual": "差异",
+      "hit": true
+    },
+    {
+      "layer": "语义层",
+      "case_id": "gold-sem-hw-019",
+      "rule_id": "R14",
+      "expected": "无法判定",
+      "actual": "无法判定",
+      "hit": true
+    }
+  ]
+}

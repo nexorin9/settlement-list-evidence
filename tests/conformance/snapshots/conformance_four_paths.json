@@ -1,0 +1,68 @@
+{
+  "snapshot_version": 1,
+  "generated_by": "tests/conformance/make_conformance_fixture.py",
+  "source_case": "tests/conformance/source_case/source_case.json",
+  "synthetic": true,
+  "encounter_no": "CONF-CASE-9001-01",
+  "dict_version": "CONF-REGISTRY-2026Q4",
+  "comparison_conventions": [
+    "records 按文书内帧对齐：record_id 映射由 manifest 给出（file_drop 全篇统一 REC-{病例号} ↔ EMR 文书号）",
+    "records 文本：fd.text == emr.text + suffix（suffix 仅「非末篇文书的最后一段」为 \\n\\n，其余为空串；文书内分隔符两路同样吸收）",
+    "records start_index：fd.start_index == base_offset + emr.start_index（文书内偏移显式换算）",
+    "records para_no：fd.para_no == base_para_no + emr.para_no - 1（文书内帧相等）",
+    "charges/settlement 金额：Decimal 规范化字符串（数值相等即一致，去尾零定点展开）",
+    "settlement.手术操作条目：只比对四路共有键（名称/代码）；file_drop 独有键「是否主手术操作」显式记录为已知路径差异",
+    "dict_version：以注册表路径产出为准，其余三路归一时用同一版本值",
+    "registry 条目码表：源病例用到的每个编码在注册表对应域内必须有同名条目（registry_coverage）"
+  ],
+  "summary": {
+    "settlement_field_count": 12,
+    "charges_row_count": 10,
+    "records_para_count": 5,
+    "document_count": 3,
+    "file_drop_warning_count": 0,
+    "registry_items": {
+      "icd10": 5,
+      "icd9cm3": 1
+    },
+    "registry_codes": {
+      "icd10": [
+        "J18900",
+        "E11900",
+        "I10900",
+        "E78500",
+        "A09900"
+      ],
+      "icd9cm3": [
+        "332200"
+      ]
+    },
+    "emr_pages_fetched": 3,
+    "emr_total_documents": 3,
+    "emr_degraded": false
+  },
+  "documents": [
+    {
+      "doc_record_id": "CONF-REC-01",
+      "doc_type": "入院记录",
+      "para_count": 2,
+      "base_offset": 0,
+      "base_para_no": 1
+    },
+    {
+      "doc_record_id": "CONF-REC-02",
+      "doc_type": "病程记录",
+      "para_count": 1,
+      "base_offset": 234,
+      "base_para_no": 3
+    },
+    {
+      "doc_record_id": "CONF-REC-03",
+      "doc_type": "出院记录",
+      "para_count": 2,
+      "base_offset": 382,
+      "base_para_no": 4
+    }
+  ],
+  "diffs": {}
+}

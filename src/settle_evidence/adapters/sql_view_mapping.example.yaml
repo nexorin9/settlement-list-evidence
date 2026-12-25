@@ -1,0 +1,53 @@
+# HIS 只读 SQL 视图 · 视图名与字段映射示例（随包参照，非空壳）。
+#
+# 用法：load_mapping("本文件路径") 或把本院实际视图名/列名抄一份再改。
+# 结构：homepage / settlement / charges 三段；每段描述
+#   view        —— 视图名（各院不同，这里给的是常见命名）
+#   key_column  —— 病例号所在的键列（绑定参数查询，不拼 SQL）
+#   fields      —— 内部字段名: 视图列名（内部结构固定，列名随院映射）
+# settlement.entries 可再挂行级子视图（出院诊断条目），派生口径与目录投递一致。
+
+homepage:
+  view: v_ma_homepage
+  key_column: case_no
+  fields:
+    主诊断名称: main_diag_name
+    主诊断代码: main_diag_code
+    性别: sex
+    年龄: age
+
+settlement:
+  view: v_ma_settlement
+  key_column: case_no
+  fields:
+    病例号: case_no
+    住院流水号: seq_no
+    医保结算等级: settle_level
+    入院日期: admit_date
+    出院日期: discharge_date
+    金额合计: total_amount
+    医保统筹基金支付: fund_pay
+    离院方式: discharge_mode
+    拟接收机构名称: target_org
+  entries:
+    出院诊断条目:
+      view: v_ma_diagnosis
+      key_column: case_no
+      fields:
+        诊断类别: diag_category
+        名称: diag_name
+        代码: diag_code
+        是否主诊断: is_main_diag
+        手术名称: opera_name
+        手术代码: opera_code
+        是否主手术操作: is_main_opera
+
+charges:
+  view: v_ma_charges
+  key_column: case_no
+  fields:
+    项目码: item_code
+    名称: item_name
+    金额: amount
+    发生日期: charge_date
+    费用类别: charge_category

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "settlement-list-evidence"
+version = "0.1.0"
+description = "结算清单填报取证系统 —— 病案室编码员的桌面取证小工具"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6",
+    "httpx>=0.27",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+settle-evidence = "settle_evidence.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+# 样式模板与图标资源随包发布：装完即可跑，不依赖仓库里的源文件路径。
+# SQL 视图映射示例（各院覆盖用）同样随包参照。
+[tool.setuptools.package-data]
+"settle_evidence.ui" = ["*.qss", "icons/*.svg", "icons/NOTICE.md"]
+"settle_evidence.adapters" = ["*.example.yaml"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

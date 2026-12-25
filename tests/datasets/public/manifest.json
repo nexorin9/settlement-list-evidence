@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-22 02:11:04",
+  "degraded_note": "",
+  "results": [
+    {
+      "id": "nhsa_settlement_list_34",
+      "title": "医疗保障基金结算清单及填写规范（医保办发〔2021〕34 号修订版）",
+      "status": "skipped_existing",
+      "detail": "已存在且完整性校验通过，跳过下载（幂等）",
+      "path": "D:\\Agent-CFRS4\\projects\\round_127_20261124_012143\\settlement-list-evidence\\tests\\datasets\\public\\nhsa_settlement_list_34\\settlement_list_34.pdf",
+      "bytes": 4376572,
+      "sha256": "7d581d27ce1882898e9f623d6d90c35cce0235d5123490418ed3165da5f36cc8",
+      "integrity_failures": []
+    },
+    {
+      "id": "govcn_mrq_control_2021",
+      "title": "病案管理质量控制指标（2021 年版）（国卫办医函〔2021〕28 号附件）",
+      "status": "skipped_existing",
+      "detail": "已存在且完整性校验通过，跳过下载（幂等）",
+      "path": "D:\\Agent-CFRS4\\projects\\round_127_20261124_012143\\settlement-list-evidence\\tests\\datasets\\public\\govcn_mrq_control_2021\\mrq_control_2021.pdf",
+      "bytes": 250279,
+      "sha256": "757d26e50ee546cf1eae8ff5e270094929ee53d1f03c25ac2d6c8cbbf70bbe74",
+      "integrity_failures": []
+    },
+    {
+      "id": "mr_writing_spec_2010",
+      "title": "病历书写基本规范（卫医政发〔2010〕11 号，全文转载）",
+      "status": "fetched",
+      "detail": "下载成功且完整性校验通过",
+      "path": "D:\\Agent-CFRS4\\projects\\round_127_20261124_012143\\settlement-list-evidence\\tests\\datasets\\public\\mr_writing_spec_2010\\mr_writing_spec_2010.html",
+      "bytes": 58242,
+      "sha256": "652df8d0c24c7e45865dc87f643f9d6e66a41657272a6ac6b1a5f686fac8dc04",
+      "integrity_failures": []
+    },
+    {
+      "id": "uci_diabetes_130_readmission",
+      "title": "UCI Diabetes 130-US hospitals 1999-2008（结构化住院诊疗公开样例）",
+      "status": "failed",
+      "detail": "下载失败：ConnectTimeout: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。；无本地缓存快照；本次未获取新数据",
+      "path": "",
+      "bytes": 0,
+      "sha256": "",
+      "integrity_failures": []
+    },
+    {
+      "id": "chip_evaluation_page",
+      "title": "CHIP 中国健康信息处理大会公开评测集说明页",
+      "status": "failed",
+      "detail": "下载失败：ConnectError: [Errno 11001] getaddrinfo failed；无本地缓存快照；本次未获取新数据",
+      "path": "",
+      "bytes": 0,
+      "sha256": "",
+      "integrity_failures": []
+    }
+  ]
+}

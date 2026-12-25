@@ -1,0 +1,1704 @@
+{
+  "generated_at": "2026-12-22 02:27:15",
+  "cases_total": 72,
+  "cases_scorable": 35,
+  "cases_skipped": [
+    {
+      "case_id": "gold-det-imp-001",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-002",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-003",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-004",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-005",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-006",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-007",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-008",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-006",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-010",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-013",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-014",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-015",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-016",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-017",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-018",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-021",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-022",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-023",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-024",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-025",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-026",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-027",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-028",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-029",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-030",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-031",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-033",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-034",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-036",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-037",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-038",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-039",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-040",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-042",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-sem-hw-004",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-sem-hw-011",
+      "reason": "条款型样例（无支撑段落），不参与检索评测"
+    }
+  ],
+  "recall_by_k": {
+    "3": 1.0,
+    "5": 1.0
+  },
+  "miss_attribution": {},
+  "per_case": [
+    {
+      "case_id": "gold-det-imp-001",
+      "rule_id": "R4",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-002",
+      "rule_id": "R2",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-003",
+      "rule_id": "R5",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-004",
+      "rule_id": "R11",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-005",
+      "rule_id": "R9",
+      "query": [
+        "感染性胃肠炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-006",
+      "rule_id": "R1",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-007",
+      "rule_id": "R12",
+      "query": [
+        "急性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-imp-008",
+      "rule_id": "R3",
+      "query": [
+        "慢性阻塞性肺疾病"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-001",
+      "rule_id": "R4",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          2,
+          3
+        ],
+        "5": [
+          1,
+          2,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-002",
+      "rule_id": "R4",
+      "query": [
+        "脑梗死"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-003",
+      "rule_id": "R1",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "5": [
+          3,
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-004",
+      "rule_id": "R1",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          1
+        ],
+        "5": [
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-005",
+      "rule_id": "R5",
+      "query": [
+        "上消化道出血"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-006",
+      "rule_id": "R11",
+      "query": [
+        "胆囊结石伴胆囊炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-007",
+      "rule_id": "R12",
+      "query": [
+        "急性阑尾炎"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          1,
+          3
+        ],
+        "5": [
+          2,
+          1,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-008",
+      "rule_id": "R9",
+      "query": [
+        "扩张型心肌病"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-009",
+      "rule_id": "R1",
+      "query": [
+        "上消化道出血"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          3,
+          2
+        ],
+        "5": [
+          1,
+          3,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-010",
+      "rule_id": "R1",
+      "query": [
+        "急性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-011",
+      "rule_id": "R2",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "5": [
+          3,
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-012",
+      "rule_id": "R2",
+      "query": [
+        "胆囊结石伴胆囊炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-013",
+      "rule_id": "R2",
+      "query": [
+        "脑梗死"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-014",
+      "rule_id": "R2",
+      "query": [
+        "慢性阻塞性肺疾病"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-015",
+      "rule_id": "R2",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-016",
+      "rule_id": "R3",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-017",
+      "rule_id": "R3",
+      "query": [],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-018",
+      "rule_id": "R3",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-019",
+      "rule_id": "R4",
+      "query": [
+        "高血压3级（极高危）"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          3,
+          2
+        ],
+        "5": [
+          1,
+          3,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-020",
+      "rule_id": "R5",
+      "query": [
+        "慢性心力衰竭急性加重"
+      ],
+      "expected_paras": [
+        2,
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          3,
+          2
+        ],
+        "5": [
+          1,
+          3,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-021",
+      "rule_id": "R5",
+      "query": [
+        "胆囊结石伴胆囊炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-022",
+      "rule_id": "R6",
+      "query": [
+        "急性ST段抬高型心肌梗死"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-023",
+      "rule_id": "R6",
+      "query": [
+        "急性ST段抬高型心肌梗死"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-024",
+      "rule_id": "R6",
+      "query": [
+        "急性ST段抬高型心肌梗死"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-025",
+      "rule_id": "R6",
+      "query": [
+        "急性支气管炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-026",
+      "rule_id": "R7",
+      "query": [
+        "腹腔镜术后腹腔感染"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-027",
+      "rule_id": "R7",
+      "query": [
+        "上呼吸道感染"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-028",
+      "rule_id": "R7",
+      "query": [
+        "股骨骨折（闭合性）"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-029",
+      "rule_id": "R8",
+      "query": [
+        "重症肺炎伴呼吸衰竭"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-030",
+      "rule_id": "R8",
+      "query": [
+        "重型颅脑损伤"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-031",
+      "rule_id": "R8",
+      "query": [
+        "急性胃黏膜病变"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-032",
+      "rule_id": "R9",
+      "query": [
+        "胆囊结石伴胆囊炎"
+      ],
+      "expected_paras": [
+        1
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-033",
+      "rule_id": "R9",
+      "query": [
+        "高脂血症"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-034",
+      "rule_id": "R9",
+      "query": [
+        "社区获得性肺炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-035",
+      "rule_id": "R10",
+      "query": [
+        "不稳定性心绞痛"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-036",
+      "rule_id": "R10",
+      "query": [
+        "胆囊结石伴胆囊炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-037",
+      "rule_id": "R10",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-038",
+      "rule_id": "R11",
+      "query": [
+        "急性胃炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-039",
+      "rule_id": "R11",
+      "query": [
+        "急性胆管炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-040",
+      "rule_id": "R11",
+      "query": [
+        "肾绞痛"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-det-hw-041",
+      "rule_id": "R12",
+      "query": [
+        "急性阑尾炎"
+      ],
+      "expected_paras": [
+        1
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-det-hw-042",
+      "rule_id": "R12",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-sem-hw-001",
+      "rule_id": "R14",
+      "query": [
+        "急性ST段抬高型心肌梗死"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-002",
+      "rule_id": "R14",
+      "query": [
+        "急性支气管炎"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          1,
+          3
+        ],
+        "5": [
+          2,
+          1,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-003",
+      "rule_id": "R13",
+      "query": [
+        "急性前壁心肌梗死"
+      ],
+      "expected_paras": [
+        2,
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          2,
+          3
+        ],
+        "5": [
+          1,
+          2,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-004",
+      "rule_id": "R13",
+      "query": [
+        "急性化脓性阑尾炎"
+      ],
+      "expected_paras": [],
+      "available_paras": [
+        1,
+        2
+      ],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-sem-hw-005",
+      "rule_id": "R13",
+      "query": [
+        "直肠恶性肿瘤"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          3,
+          2
+        ],
+        "5": [
+          1,
+          3,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-006",
+      "rule_id": "R13",
+      "query": [
+        "急性穿孔性腹膜炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "5": [
+          3,
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-007",
+      "rule_id": "R13",
+      "query": [
+        "直肠恶性肿瘤"
+      ],
+      "expected_paras": [
+        2,
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "5": [
+          3,
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-008",
+      "rule_id": "R13",
+      "query": [
+        "热液烫伤（多部位，35%TBSA，II–III度混合）"
+      ],
+      "expected_paras": [
+        1
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-009",
+      "rule_id": "R13",
+      "query": [
+        "右侧多发性肋骨骨折"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-010",
+      "rule_id": "R13",
+      "query": [
+        "急性有机磷农药中毒"
+      ],
+      "expected_paras": [
+        1
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-011",
+      "rule_id": "R13",
+      "query": [
+        "中毒（成分待查）"
+      ],
+      "expected_paras": [],
+      "available_paras": [
+        1,
+        2
+      ],
+      "hits_by_k": {},
+      "miss_reasons": {},
+      "skipped": true,
+      "skip_reason": "条款型样例（无支撑段落），不参与检索评测"
+    },
+    {
+      "case_id": "gold-sem-hw-012",
+      "rule_id": "R13",
+      "query": [
+        "急性脑梗死"
+      ],
+      "expected_paras": [
+        1,
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          1,
+          3
+        ],
+        "5": [
+          2,
+          1,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-013",
+      "rule_id": "R13",
+      "query": [
+        "头晕"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-014",
+      "rule_id": "R13",
+      "query": [
+        "右侧腹股沟疝"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          2,
+          3
+        ],
+        "5": [
+          1,
+          2,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-015",
+      "rule_id": "R13",
+      "query": [
+        "右侧腹股沟疝"
+      ],
+      "expected_paras": [
+        1,
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          1,
+          2,
+          3
+        ],
+        "5": [
+          1,
+          2,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-016",
+      "rule_id": "R14",
+      "query": [
+        "右股骨干骨折"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          1,
+          3
+        ],
+        "5": [
+          2,
+          1,
+          3
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-017",
+      "rule_id": "R14",
+      "query": [
+        "急性脑梗死"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-018",
+      "rule_id": "R14",
+      "query": [
+        "急性胃肠炎"
+      ],
+      "expected_paras": [
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          2,
+          3,
+          1
+        ],
+        "5": [
+          2,
+          3,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-019",
+      "rule_id": "R14",
+      "query": [
+        "急性脑梗死"
+      ],
+      "expected_paras": [
+        2,
+        3
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-020",
+      "rule_id": "R13",
+      "query": [
+        "热液烫伤（多部位，30%TBSA，II度为主）"
+      ],
+      "expected_paras": [
+        1
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-021",
+      "rule_id": "R14",
+      "query": [
+        "急性阑尾炎"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          2,
+          1
+        ],
+        "5": [
+          3,
+          2,
+          1
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    },
+    {
+      "case_id": "gold-sem-hw-022",
+      "rule_id": "R13",
+      "query": [
+        "急性镇静催眠药物中毒"
+      ],
+      "expected_paras": [
+        2
+      ],
+      "available_paras": [
+        1,
+        2,
+        3
+      ],
+      "hits_by_k": {
+        "3": [
+          3,
+          1,
+          2
+        ],
+        "5": [
+          3,
+          1,
+          2
+        ]
+      },
+      "miss_reasons": {},
+      "skipped": false,
+      "skip_reason": ""
+    }
+  ]
+}

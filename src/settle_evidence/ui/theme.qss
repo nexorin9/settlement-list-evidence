@@ -1,0 +1,471 @@
+/* 结算清单填报取证系统 · 桌面样式表（模板）
+ *
+ * 本文件是模板：所有取值走双花括号占位符，由 ui/theme.py 的 render_qss()
+ * 在启动时注入令牌值。改色 / 改字号 / 改进距只改 theme.py 的 TOKENS，
+ * 不改这里；模板里不出现任何裸色值与裸字号。
+ *
+ * 硬约束：uis/UI_BASELINE.md
+ *   - 令牌先行：颜色 / 字号 / 间距 / 圆角 / 阴影 / 时长一律走令牌
+ *   - 一屏一个主角：每屏只保留一个 primary 按钮，其余降级为次按钮
+ *   - 七态齐备：默认 / 悬停 / 按下 / 焦点可见 / 禁用 / 加载 / 空与错
+ */
+
+/* ---------------- 基础容器 ---------------- */
+QWidget {
+    background-color: {{color_page_bg}};
+    color: {{color_text_primary}};
+    font-family: {{font_family_sans}};
+    font-size: {{font_size_base}};
+}
+
+QMainWindow, QDialog {
+    background-color: {{color_page_bg}};
+}
+
+QWidget#card, QGroupBox {
+    background-color: {{color_surface}};
+    border: {{size_hairline}} solid {{color_border}};
+    border-radius: {{radius_lg}};
+}
+
+QGroupBox {
+    margin-top: {{space_3}};
+    padding: {{space_4}};
+    font-size: {{font_size_lg}};
+    font-weight: {{font_weight_semibold}};
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: {{space_4}};
+    padding: 0 {{space_2}};
+    color: {{color_text_primary}};
+}
+
+/* ---------------- 文本层级 ---------------- */
+QLabel {
+    background: transparent;
+    color: {{color_text_primary}};
+}
+
+QLabel[role="title"] {
+    font-size: {{font_size_xl}};
+    font-weight: {{font_weight_semibold}};
+}
+
+QLabel[role="subtitle"] {
+    font-size: {{font_size_sm}};
+    color: {{color_text_secondary}};
+}
+
+QLabel[role="caption"] {
+    font-size: {{font_size_xs}};
+    color: {{color_text_secondary}};
+}
+
+QLabel[role="number"] {
+    font-size: {{font_size_3xl}};
+    font-weight: {{font_weight_semibold}};
+}
+
+/* 状态标签：语义四色只用于状态，不作装饰；颜色之外必带文字 */
+QLabel[status="diff"] {
+    color: {{color_danger}};
+    background-color: {{color_danger_subtle}};
+    border-radius: {{radius_full}};
+    padding: {{space_1}} {{space_2}};
+    font-size: {{font_size_xs}};
+}
+
+QLabel[status="pending"] {
+    color: {{color_warning}};
+    background-color: {{color_warning_subtle}};
+    border-radius: {{radius_full}};
+    padding: {{space_1}} {{space_2}};
+    font-size: {{font_size_xs}};
+}
+
+QLabel[status="ok"] {
+    color: {{color_success}};
+    background-color: {{color_success_subtle}};
+    border-radius: {{radius_full}};
+    padding: {{space_1}} {{space_2}};
+    font-size: {{font_size_xs}};
+}
+
+QLabel[status="info"] {
+    color: {{color_info}};
+    background-color: {{color_info_subtle}};
+    border-radius: {{radius_full}};
+    padding: {{space_1}} {{space_2}};
+    font-size: {{font_size_xs}};
+}
+
+/* ---------------- 按钮 ---------------- */
+QPushButton {
+    background-color: {{color_surface}};
+    color: {{color_text_primary}};
+    border: {{size_hairline}} solid {{color_border_strong}};
+    border-radius: {{radius_md}};
+    padding: 0 {{space_4}};
+    min-height: {{size_control_height_md}};
+    font-size: {{font_size_base}};
+}
+
+QPushButton:hover {
+    background-color: {{color_surface_hover}};
+    border-color: {{color_primary}};
+}
+
+QPushButton:pressed {
+    background-color: {{color_pressed_bg}};
+}
+
+QPushButton:focus {
+    border: {{size_focus_ring}} solid {{color_ring}};
+}
+
+QPushButton:disabled {
+    background-color: {{color_surface_subtle}};
+    color: {{color_text_placeholder}};
+    border-color: {{color_border}};
+}
+
+QPushButton[variant="primary"] {
+    background-color: {{color_primary}};
+    color: {{color_text_on_primary}};
+    border-color: {{color_primary}};
+}
+
+QPushButton[variant="primary"]:hover {
+    background-color: {{color_primary_hover}};
+}
+
+QPushButton[variant="primary"]:pressed {
+    background-color: {{color_primary_pressed}};
+}
+
+QPushButton[variant="danger"] {
+    background-color: {{color_danger}};
+    color: {{color_text_on_semantic}};
+    border-color: {{color_danger}};
+}
+
+QPushButton[variant="danger"]:hover {
+    background-color: {{color_danger_hover}};
+}
+
+QPushButton[size="lg"] {
+    min-height: {{size_control_height_lg}};
+}
+
+/* ---------------- 输入类控件 ---------------- */
+QLineEdit, QPlainTextEdit, QTextEdit, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: {{color_surface}};
+    color: {{color_text_primary}};
+    border: {{size_hairline}} solid {{color_border_strong}};
+    border-radius: {{radius_md}};
+    padding: 0 {{space_3}};
+    min-height: {{size_control_height_md}};
+    selection-background-color: {{color_primary}};
+    selection-color: {{color_text_on_primary}};
+}
+
+QLineEdit:hover, QPlainTextEdit:hover, QTextEdit:hover,
+QSpinBox:hover, QDoubleSpinBox:hover, QDateEdit:hover {
+    border-color: {{color_primary}};
+}
+
+QLineEdit:focus, QPlainTextEdit:focus, QTextEdit:focus,
+QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus {
+    border: {{size_focus_ring}} solid {{color_ring}};
+}
+
+QLineEdit:disabled, QPlainTextEdit:disabled, QTextEdit:disabled,
+QSpinBox:disabled, QDoubleSpinBox:disabled, QDateEdit:disabled {
+    background-color: {{color_surface_subtle}};
+    color: {{color_text_placeholder}};
+    border-color: {{color_border}};
+}
+
+QLineEdit[state="error"], QPlainTextEdit[state="error"] {
+    border: {{size_focus_ring}} solid {{color_danger}};
+}
+
+QLineEdit::placeholder, QPlainTextEdit::placeholder {
+    color: {{color_text_placeholder}};
+}
+
+QComboBox {
+    background-color: {{color_surface}};
+    color: {{color_text_primary}};
+    border: {{size_hairline}} solid {{color_border_strong}};
+    border-radius: {{radius_md}};
+    padding: 0 {{space_3}};
+    min-height: {{size_control_height_md}};
+}
+
+QComboBox:hover {
+    border-color: {{color_primary}};
+}
+
+QComboBox:focus {
+    border: {{size_focus_ring}} solid {{color_ring}};
+}
+
+QComboBox:disabled {
+    background-color: {{color_surface_subtle}};
+    color: {{color_text_placeholder}};
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: {{space_6}};
+}
+
+QComboBox QAbstractItemView {
+    background-color: {{color_surface}};
+    border: {{size_hairline}} solid {{color_border}};
+    selection-background-color: {{color_primary_subtle}};
+    selection-color: {{color_text_primary}};
+}
+
+/* ---------------- 勾选 ---------------- */
+QCheckBox {
+    spacing: {{space_2}};
+    color: {{color_text_primary}};
+    min-height: {{size_control_height_sm}};
+}
+
+QCheckBox:hover {
+    color: {{color_primary}};
+}
+
+QCheckBox:focus {
+    color: {{color_primary}};
+}
+
+QCheckBox:disabled {
+    color: {{color_text_placeholder}};
+}
+
+QCheckBox::indicator {
+    width: {{size_checkbox}};
+    height: {{size_checkbox}};
+    border: {{size_hairline}} solid {{color_border_strong}};
+    border-radius: {{radius_sm}};
+    background: {{color_surface}};
+}
+
+QCheckBox::indicator:hover {
+    border-color: {{color_primary}};
+}
+
+QCheckBox::indicator:checked {
+    background-color: {{color_primary}};
+    border-color: {{color_primary}};
+}
+
+/* ---------------- 表格（核查类产品的主界面）---------------- */
+QTableView {
+    background-color: {{color_surface}};
+    alternate-background-color: {{color_surface_subtle}};
+    border: {{size_hairline}} solid {{color_border}};
+    border-radius: {{radius_lg}};
+    gridline-color: {{color_border}};
+    font-size: {{font_size_sm}};
+    selection-background-color: {{color_primary_subtle}};
+    selection-color: {{color_text_primary}};
+}
+
+QTableView::item {
+    padding: {{space_2}};
+    border: none;
+}
+
+QTableView::item:hover {
+    background-color: {{color_surface_hover}};
+}
+
+QTableView::item:selected {
+    background-color: {{color_primary_subtle}};
+    color: {{color_text_primary}};
+}
+
+QHeaderView {
+    background-color: {{color_surface_subtle}};
+}
+
+QHeaderView::section {
+    background-color: {{color_surface_subtle}};
+    color: {{color_text_secondary}};
+    border: none;
+    border-bottom: {{size_hairline}} solid {{color_border}};
+    padding: {{space_2}} {{space_3}};
+    font-size: {{font_size_xs}};
+    font-weight: {{font_weight_semibold}};
+}
+
+QHeaderView::section:hover {
+    background-color: {{color_surface_hover}};
+    color: {{color_text_primary}};
+}
+
+QTreeView {
+    background-color: {{color_surface}};
+    border: {{size_hairline}} solid {{color_border}};
+    border-radius: {{radius_lg}};
+    font-size: {{font_size_sm}};
+}
+
+/* ---------------- 选项卡 ---------------- */
+QTabBar::tab {
+    background: transparent;
+    color: {{color_text_secondary}};
+    padding: {{space_2}} {{space_4}};
+    border-bottom: {{size_hairline}} solid transparent;
+}
+
+QTabBar::tab:hover {
+    color: {{color_text_primary}};
+}
+
+QTabBar::tab:focus {
+    color: {{color_primary}};
+}
+
+QTabBar::tab:selected {
+    color: {{color_primary}};
+    border-bottom: {{size_focus_ring}} solid {{color_primary}};
+    font-weight: {{font_weight_semibold}};
+}
+
+/* ---------------- 滚动条 ---------------- */
+QScrollBar:vertical {
+    background: transparent;
+    width: {{size_scrollbar_thin}};
+    margin: 0;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: {{size_scrollbar_thin}};
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: {{color_border_strong}};
+    border-radius: {{radius_sm}};
+    min-height: {{size_row_height_compact}};
+}
+
+QScrollBar::handle:vertical:hover {
+    background: {{color_text_placeholder}};
+}
+
+QScrollBar::handle:horizontal {
+    background: {{color_border_strong}};
+    border-radius: {{radius_sm}};
+    min-width: {{size_row_height_compact}};
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: {{color_text_placeholder}};
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    height: 0;
+    width: 0;
+}
+
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: transparent;
+}
+
+/* ---------------- 提示与进度 ---------------- */
+QToolTip {
+    background-color: {{color_text_primary}};
+    color: {{color_surface}};
+    border: {{size_hairline}} solid {{color_text_primary}};
+    border-radius: {{radius_md}};
+    padding: {{space_2}} {{space_3}};
+    font-size: {{font_size_xs}};
+}
+
+QProgressBar {
+    background-color: {{color_surface_subtle}};
+    border: {{size_hairline}} solid {{color_border}};
+    border-radius: {{radius_md}};
+    height: {{size_control_height_sm}};
+    text-align: center;
+    color: {{color_text_secondary}};
+    font-size: {{font_size_xs}};
+}
+
+QProgressBar::chunk {
+    background-color: {{color_primary}};
+    border-radius: {{radius_sm}};
+}
+
+/* ---------------- 分隔、状态栏、菜单 ---------------- */
+QSplitter::handle {
+    background-color: {{color_border}};
+}
+
+QSplitter::handle:hover {
+    background-color: {{color_primary}};
+}
+
+QSplitter::handle:horizontal {
+    width: {{size_hairline}};
+}
+
+QSplitter::handle:vertical {
+    height: {{size_hairline}};
+}
+
+QStatusBar {
+    background-color: {{color_surface}};
+    color: {{color_text_secondary}};
+    border-top: {{size_hairline}} solid {{color_border}};
+    font-size: {{font_size_xs}};
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+QMenu {
+    background-color: {{color_surface}};
+    border: {{size_hairline}} solid {{color_border}};
+    border-radius: {{radius_md}};
+    padding: {{space_1}};
+}
+
+QMenu::item {
+    padding: {{space_2}} {{space_4}};
+    border-radius: {{radius_sm}};
+    color: {{color_text_primary}};
+}
+
+QMenu::item:selected {
+    background-color: {{color_primary_subtle}};
+}
+
+QMenu::item:disabled {
+    color: {{color_text_placeholder}};
+}
+
+QMenu::separator {
+    height: {{size_hairline}};
+    background: {{color_border}};
+    margin: {{space_1}} {{space_2}};
+}
+
+/* ---------------- 减少动效 ----------------
+ * CSS 侧的等价物是 @media (prefers-reduced-motion: reduce)。
+ * Qt 没有该媒体查询：本产品用「减少动效」开关（环境变量 UI_REDUCED_MOTION /
+ * QT_REDUCED_MOTION，默认跟随系统）。开启时 theme.py 在注入阶段把
+ * duration_1..duration_4 全部置 0ms、取消位移，只保留透明度变化；
+ * 业务代码不写死时长，一律经 theme.motion_duration() 取档位。
+ */

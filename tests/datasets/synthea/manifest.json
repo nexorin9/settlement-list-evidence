@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-22 02:28:29",
+  "generator": "scripts/gen_synthea.py",
+  "source": "builtin_synthetic_generator",
+  "seed": 20261124,
+  "synthetic": true,
+  "synthetic_notice": "本产物是配置化生成的**结构化合成数据**，不是真实医院数据，不得在报告或界面中表述为来自真实医院；病例号/流水号/编码条目均为合成占位。",
+  "license": "合成数据自产，无第三方许可；参照的编码骨架属国家医保局公开编码标准（医保发〔2019〕55 号附件，见 domain/dictionaries/医保编码规则_ICD与药品.md）。",
+  "encounters": 800,
+  "documents": 2898,
+  "paragraphs": 5298,
+  "thresholds": {
+    "min_encounters": 500,
+    "min_paragraphs": 5000
+  },
+  "thresholds_met": true,
+  "cases_sha256": "0cf7863d5d22b86416b6cf31076c4729e7ff9f4b74fb56e4179b6c0a18d91a4d",
+  "skeleton_crosscheck": {
+    "domain_file_found": true,
+    "pattern_checked": true,
+    "note": "已按 domain 编码规则文件核对位结构口径（ICD-10：1 字母+5 数字；ICD-9-CM-3：6 位全数字）",
+    "domain_file": "..\\domain\\dictionaries\\医保编码规则_ICD与药品.md"
+  }
+}

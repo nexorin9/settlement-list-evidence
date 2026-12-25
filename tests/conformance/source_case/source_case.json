@@ -1,0 +1,114 @@
+{
+  "fixture_version": 1,
+  "synthetic": true,
+  "note": "四路一致性比对（T23）的同源样例：人工编写的脱敏合成病例，不是真实医院数据。同一份源数据派生四种形态——目录投递（xlsx+csv+txt）/ EMR 规范响应 / HIS 只读 SQL 视图行 / 字典注册表条目，由 tests/conformance/make_conformance_fixture.py 生成，语义同一而形态不同。编码取医保版 6 位结构（疾病诊断 1 位大写字母+5 位数字、手术操作 6 位全数字，参照医保发〔2019〕55 号附件的公开编码结构），条目为合成占位，只保证结构合法与四路同源，不保证与官方码表逐码一致。",
+  "case": {
+    "case_no": "CONF-CASE-9001",
+    "seq_no": "01",
+    "settle_level": "三级甲等",
+    "admit_date": "2026-06-01",
+    "discharge_date": "2026-06-13",
+    "total_amount": "4520.90",
+    "fund_pay": "3120.50",
+    "discharge_mode": "1",
+    "target_org": "",
+    "inpatient_type": "1",
+    "homepage": {
+      "sex": "男",
+      "age": 64,
+      "main_diag_name": "社区获得性肺炎",
+      "main_diag_code": "J18900"
+    },
+    "diagnosis_entries": [
+      {
+        "diag_category": "出院诊断",
+        "diag_name": "社区获得性肺炎",
+        "diag_code": "J18900",
+        "is_main_diag": "是",
+        "opera_name": "纤维支气管镜检查术",
+        "opera_code": "332200",
+        "is_main_opera": "是"
+      },
+      {
+        "diag_category": "出院诊断",
+        "diag_name": "2型糖尿病",
+        "diag_code": "E11900",
+        "is_main_diag": "否",
+        "opera_name": "",
+        "opera_code": "",
+        "is_main_opera": ""
+      },
+      {
+        "diag_category": "其他诊断",
+        "diag_name": "高血压3级（极高危）",
+        "diag_code": "I10900",
+        "is_main_diag": "否",
+        "opera_name": "",
+        "opera_code": "",
+        "is_main_opera": ""
+      },
+      {
+        "diag_category": "其他诊断",
+        "diag_name": "高脂血症",
+        "diag_code": "E78500",
+        "is_main_diag": "否",
+        "opera_name": "",
+        "opera_code": "",
+        "is_main_opera": ""
+      }
+    ],
+    "charges": [
+      {"item_code": "010101001", "item_name": "床位费(普通病房)", "amount": "1080.00", "charge_date": "2026-06-01", "category": "床位费"},
+      {"item_code": "010101002", "item_name": "诊察费(住院每日一次)", "amount": "144.00", "charge_date": "2026-06-01", "category": "诊察费"},
+      {"item_code": "010301001", "item_name": "胸部CT平扫", "amount": "320.00", "charge_date": "2026-06-02", "category": "影像学检查费"},
+      {"item_code": "010401001", "item_name": "血常规+CRP测定", "amount": "96.50", "charge_date": "2026-06-02", "category": "化验费"},
+      {"item_code": "010501001", "item_name": "左氧氟沙星注射液(0.2g)", "amount": "58.60", "charge_date": "2026-06-02", "category": "西药费"},
+      {"item_code": "010501002", "item_name": "复方苦参注射液", "amount": "88.60", "charge_date": "2026-06-03", "category": "西药费"},
+      {"item_code": "020101001", "item_name": "一次性使用缝合包(带针)", "amount": "45.20", "charge_date": "2026-06-01", "category": "卫生材料费"},
+      {"item_code": "030201001", "item_name": "纤维支气管镜检查术", "amount": "1260.00", "charge_date": "2026-06-04", "category": "手术费"},
+      {"item_code": "030201002", "item_name": "护理费(Ⅰ级)", "amount": "336.00", "charge_date": "2026-06-01", "category": "护理费"},
+      {"item_code": "010801001", "item_name": "一般诊疗费", "amount": "360.00", "charge_date": "2026-06-13", "category": "一般诊疗费"}
+    ],
+    "documents": [
+      {
+        "record_id": "CONF-REC-01",
+        "doc_type": "入院记录",
+        "blocks": [
+          "【入院记录】\n患者男，64岁。因“发热伴咳嗽3天，气促加重1天”经门诊收入院。查体：T 38.6℃，P 98次/分，R 22次/分，BP 136/84mmHg。神志清楚，精神倦怠，双肺呼吸音粗，右肺下叶可闻及湿性啰音。\n入院诊断：1. 社区获得性肺炎 2. 2型糖尿病 3. 高血压3级（极高危）",
+          "初步处理：抗感染、祛痰、补液及对症支持；完善血常规、CRP、痰培养与胸部CT；心电监护下观察生命体征，如气促加重或血氧下降，通知值班医师并评估转入重症监护病房指征。"
+        ]
+      },
+      {
+        "record_id": "CONF-REC-02",
+        "doc_type": "病程记录",
+        "blocks": [
+          "【病程记录·首次】\n入院第3天，体温峰值38.2℃，咳嗽咳白色黏痰，量较前减少。复查血常规白细胞 11.2×10^9/L、CRP 48mg/L，胸部CT示右肺下片状阴影。主治医师查房意见：社区获得性肺炎诊断成立，继续左氧氟沙星抗感染治疗，加用雾化祛痰，三天后复查炎症指标，动态评估降阶梯治疗。"
+        ]
+      },
+      {
+        "record_id": "CONF-REC-03",
+        "doc_type": "出院记录",
+        "blocks": [
+          "【出院记录】\n出院诊断：1. 社区获得性肺炎（主要诊断） 2. 2型糖尿病 3. 高血压3级（极高危） 4. 高脂血症\n出院情况：患者连续3天无发热，咳嗽明显减轻，查体双肺呼吸音稍粗，未闻及明显湿性啰音，生命体征平稳，今日自动出院要求回家继续口服药物治疗。",
+          "出院医嘱：继续口服抗感染药物3天；控制饮食，监测血糖血压变化；1周后呼吸内科门诊复查血常规、CRP与胸部影像；如再发热或气促加重及时就诊。"
+        ]
+      }
+    ]
+  },
+  "registry": {
+    "version": "CONF-REGISTRY-2026Q4",
+    "note": "字典注册表样例：版本供给路径。条目码表覆盖本例用到的全部诊断与手术代码，另含一条例内未用代码以证明注册表可以大于单例用码。合成数据。",
+    "domains": {
+      "icd10": [
+        {"code": "J18900", "name": "社区获得性肺炎"},
+        {"code": "E11900", "name": "2型糖尿病"},
+        {"code": "I10900", "name": "高血压3级（极高危）"},
+        {"code": "E78500", "name": "高脂血症"},
+        {"code": "A09900", "name": "感染性胃肠炎和结肠炎"}
+      ],
+      "icd9cm3": [
+        {"code": "332200", "name": "纤维支气管镜检查术"}
+      ]
+    }
+  }
+}
